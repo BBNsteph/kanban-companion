@@ -1,0 +1,158 @@
+{
+  "users": [
+    {
+      "id": "user-demo",
+      "name": "Robert Fox",
+      "email": "robert@projecthex.com",
+      "password": "password123"
+    }
+  ],
+  "boards": {
+    "robert@projecthex.com": {
+      "columns": [
+        {
+          "id": "to-do",
+          "title": "TO DO",
+          "color": "grey",
+          "badgeClass": "badge-todo",
+          "tasks": [
+            {
+              "id": "task-1",
+              "title": "Contact Page",
+              "description": "Standard contact page with interactive form and responsive validation.",
+              "dueDate": "30 September",
+              "estimate": "2h",
+              "column": "to-do",
+              "commentsCount": 1,
+              "attachmentsCount": 2,
+              "assignees": [
+                "Robert Fox",
+                "Alex M"
+              ]
+            },
+            {
+              "id": "task-2",
+              "title": "About Page",
+              "description": "About page that tells the project's story with supporting images and illustrations.",
+              "dueDate": "30 September",
+              "estimate": "4h",
+              "column": "to-do",
+              "commentsCount": 1,
+              "attachmentsCount": 1,
+              "assignees": [
+                "Sarah C",
+                "Robert Fox"
+              ]
+            },
+            {
+              "id": "task-3",
+              "title": "Style Guide",
+              "description": "Color palette, typography scale, component library, and reusable glass tokens.",
+              "dueDate": "30 September",
+              "estimate": "3h",
+              "column": "to-do",
+              "commentsCount": 0,
+              "attachmentsCount": 1,
+              "assignees": [
+                "Robert Fox"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "in-progress",
+          "title": "IN PROGRESS",
+          "color": "yellow",
+          "badgeClass": "badge-progress",
+          "tasks": [
+            {
+              "id": "task-4",
+              "title": "Register Flow",
+              "description": "Standard register page flow with email verification after the data input.",
+              "dueDate": "30 September",
+              "estimate": "6h",
+              "column": "in-progress",
+              "commentsCount": 1,
+              "attachmentsCount": 0,
+              "assignees": [
+                "Alex M",
+                "Sarah C"
+              ]
+            },
+            {
+              "id": "task-5",
+              "title": "Sign In Page",
+              "description": "Standard sign in page with email and password, and options to login via Google, Facebook, and Apple accounts.",
+              "dueDate": "30 September",
+              "estimate": "5h",
+              "column": "in-progress",
+              "commentsCount": 0,
+              "attachmentsCount": 0,
+              "assignees": [
+                "Robert Fox"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "in-review",
+          "title": "IN REVIEW",
+          "color": "orange",
+          "badgeClass": "badge-review",
+          "tasks": [
+            {
+              "id": "task-6",
+              "title": "Landing Page",
+              "description": "The landing page for the project includes the description, features, pricing, email subscription. Please see the brand guidelines attached.",
+              "dueDate": "30 September",
+              "estimate": "8h",
+              "column": "in-review",
+              "commentsCount": 8,
+              "attachmentsCount": 1,
+              "assignees": [
+                "Robert Fox",
+                "Alex M",
+                "Sarah C"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "complete",
+          "title": "COMPLETED",
+          "color": "green",
+          "badgeClass": "badge-completed",
+          "tasks": [
+            {
+              "id": "task-7",
+              "title": "Wireframes",
+              "description": "Wireframes for all the pages, content is attached on the board.",
+              "dueDate": "22 September",
+              "estimate": "12h",
+              "column": "complete",
+              "commentsCount": 1,
+              "attachmentsCount": 3,
+              "assignees": [
+                "Robert Fox",
+                "Sarah C"
+              ]
+            },
+            {
+              "id": "task-8",
+              "title": "Privacy Page",
+              "description": "GDPR compliant privacy policy and user data disclosures.",
+              "dueDate": "30 September",
+              "estimate": "2h",
+              "column": "complete",
+              "commentsCount": 3,
+              "attachmentsCount": 1,
+              "assignees": [
+                "Alex M"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
